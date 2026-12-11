@@ -7,10 +7,12 @@ authors = [
     { name = "hin-dks", email = "attaouisalim8@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.2",
+    "seaborn>=0.13.2",
+]
 
-[project.scripts]
-projet-groupe-01 = "projet_groupe_01:main"
 
 [build-system]
 requires = ["uv_build>=0.13.10,<0.14.0"]

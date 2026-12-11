@@ -26,3 +26,4 @@ resultat = explorer.grouper_donnees(
 )
 
 print(resultat)
+

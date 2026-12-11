@@ -126,13 +126,11 @@ def filtrer_donnees(df, filtres=None, intervalles=None):
                 raise ValueError(f"Colonne inconnue : {colonne}")
 
             if isinstance(valeur, (list, tuple, set)):
-
                 resultat = resultat[
                     resultat[colonne].isin(valeur)
                 ]
 
             else:
-
                 resultat = resultat[
                     resultat[colonne] == valeur
                 ]
