@@ -1,0 +1,17 @@
+[project]
+name = "projet-groupe-01"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "hin-dks", email = "attaouisalim8@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+projet-groupe-01 = "projet_groupe_01:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"

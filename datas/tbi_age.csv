@@ -1,0 +1,232 @@
+age_group,outcome_type,injury_mechanism,estimated_count,rate_per_100k
+0-17,Emergency Department Visit,Motor Vehicle Crashes,47138.0,64.1
+0-17,Emergency Department Visit,Unintentional Falls,397190.0,539.8
+0-17,Emergency Department Visit,Unintentionally struck by or against an object,229236.0,311.6
+0-17,Emergency Department Visit,"Other unintentional injury, mechanism unspecified",55785.0,75.8
+0-17,Emergency Department Visit,Intentional self-harm,,
+0-17,Emergency Department Visit,Assault,24360.0,33.1
+0-17,Emergency Department Visit,Other or no mechanism specified,57983.0,78.8
+0-4,Emergency Department Visit,Motor Vehicle Crashes,5464.0,27.5
+0-4,Emergency Department Visit,Unintentional Falls,230776.0,1161.0
+0-4,Emergency Department Visit,Unintentionally struck by or against an object,53436.0,268.8
+0-4,Emergency Department Visit,"Other unintentional injury, mechanism unspecified",12007.0,60.4
+0-4,Emergency Department Visit,Intentional self-harm,,
+0-4,Emergency Department Visit,Assault,674.0,3.4
+0-4,Emergency Department Visit,Other or no mechanism specified,19360.0,97.4
+5-14,Emergency Department Visit,Motor Vehicle Crashes,19785.0,48.0
+5-14,Emergency Department Visit,Unintentional Falls,133084.0,323.1
+5-14,Emergency Department Visit,Unintentionally struck by or against an object,120839.0,293.4
+5-14,Emergency Department Visit,"Other unintentional injury, mechanism unspecified",30656.0,74.4
+5-14,Emergency Department Visit,Intentional self-harm,,
+5-14,Emergency Department Visit,Assault,9690.0,23.5
+5-14,Emergency Department Visit,Other or no mechanism specified,26022.0,63.2
+15-24,Emergency Department Visit,Motor Vehicle Crashes,103892.0,236.4
+15-24,Emergency Department Visit,Unintentional Falls,96568.0,219.7
+15-24,Emergency Department Visit,Unintentionally struck by or against an object,106679.0,242.7
+15-24,Emergency Department Visit,"Other unintentional injury, mechanism unspecified",37118.0,84.5
+15-24,Emergency Department Visit,Intentional self-harm,870.0,2.0
+15-24,Emergency Department Visit,Assault,65399.0,148.8
+15-24,Emergency Department Visit,Other or no mechanism specified,33395.0,76.0
+25-34,Emergency Department Visit,Motor Vehicle Crashes,71641.0,164.8
+25-34,Emergency Department Visit,Unintentional Falls,70210.0,161.6
+25-34,Emergency Department Visit,Unintentionally struck by or against an object,44404.0,102.2
+25-34,Emergency Department Visit,"Other unintentional injury, mechanism unspecified",22360.0,51.5
+25-34,Emergency Department Visit,Intentional self-harm,650.0,1.5
+25-34,Emergency Department Visit,Assault,57213.0,131.6
+25-34,Emergency Department Visit,Other or no mechanism specified,20974.0,48.3
+35-44,Emergency Department Visit,Motor Vehicle Crashes,44108.0,109.1
+35-44,Emergency Department Visit,Unintentional Falls,68830.0,170.2
+35-44,Emergency Department Visit,Unintentionally struck by or against an object,32479.0,80.3
+35-44,Emergency Department Visit,"Other unintentional injury, mechanism unspecified",17541.0,43.4
+35-44,Emergency Department Visit,Intentional self-harm,421.0,1.0
+35-44,Emergency Department Visit,Assault,34100.0,84.3
+35-44,Emergency Department Visit,Other or no mechanism specified,16503.0,40.8
+45-54,Emergency Department Visit,Motor Vehicle Crashes,40020.0,92.2
+45-54,Emergency Department Visit,Unintentional Falls,95127.0,219.2
+45-54,Emergency Department Visit,Unintentionally struck by or against an object,30495.0,70.3
+45-54,Emergency Department Visit,"Other unintentional injury, mechanism unspecified",17808.0,41.0
+45-54,Emergency Department Visit,Intentional self-harm,247.0,0.6
+45-54,Emergency Department Visit,Assault,27682.0,63.8
+45-54,Emergency Department Visit,Other or no mechanism specified,15962.0,36.8
+55-64,Emergency Department Visit,Motor Vehicle Crashes,27193.0,67.9
+55-64,Emergency Department Visit,Unintentional Falls,112460.0,280.9
+55-64,Emergency Department Visit,Unintentionally struck by or against an object,20408.0,51.0
+55-64,Emergency Department Visit,"Other unintentional injury, mechanism unspecified",12928.0,32.3
+55-64,Emergency Department Visit,Intentional self-harm,105.0,0.3
+55-64,Emergency Department Visit,Assault,11538.0,28.8
+55-64,Emergency Department Visit,Other or no mechanism specified,13387.0,33.4
+65-74,Emergency Department Visit,Motor Vehicle Crashes,13829.0,52.4
+65-74,Emergency Department Visit,Unintentional Falls,120327.0,456.1
+65-74,Emergency Department Visit,Unintentionally struck by or against an object,11937.0,45.2
+65-74,Emergency Department Visit,"Other unintentional injury, mechanism unspecified",7077.0,26.8
+65-74,Emergency Department Visit,Intentional self-harm,,
+65-74,Emergency Department Visit,Assault,2893.0,11.0
+65-74,Emergency Department Visit,Other or no mechanism specified,10051.0,38.1
+75+,Emergency Department Visit,Motor Vehicle Crashes,8176.0,41.2
+75+,Emergency Department Visit,Unintentional Falls,286031.0,1442.5
+75+,Emergency Department Visit,Unintentionally struck by or against an object,13270.0,66.9
+75+,Emergency Department Visit,"Other unintentional injury, mechanism unspecified",7440.0,37.5
+75+,Emergency Department Visit,Intentional self-harm,,
+75+,Emergency Department Visit,Assault,1260.0,6.4
+75+,Emergency Department Visit,Other or no mechanism specified,17318.0,87.3
+Total,Emergency Department Visit,Motor Vehicle Crashes,334109.0,104.9
+Total,Emergency Department Visit,Unintentional Falls,1213412.0,380.9
+Total,Emergency Department Visit,Unintentionally struck by or against an object,433947.0,136.2
+Total,Emergency Department Visit,"Other unintentional injury, mechanism unspecified",164935.0,51.8
+Total,Emergency Department Visit,Intentional self-harm,2567.0,0.8
+Total,Emergency Department Visit,Assault,210450.0,66.1
+Total,Emergency Department Visit,Other or no mechanism specified,172974.0,54.3
+0-17,Hospitalizations,Motor Vehicle Crashes,5830.0,7.9
+0-17,Hospitalizations,Unintentional Falls,7935.0,10.8
+0-17,Hospitalizations,Unintentionally struck by or against an object,1985.0,2.7
+0-17,Hospitalizations,"Other unintentional injury, mechanism unspecified",3135.0,4.3
+0-17,Hospitalizations,Intentional self-harm,,
+0-17,Hospitalizations,Assault,1535.0,2.1
+0-17,Hospitalizations,Other or no mechanism specified,2595.0,3.5
+0-4,Hospitalizations,Motor Vehicle Crashes,870.0,4.4
+0-4,Hospitalizations,Unintentional Falls,4700.0,23.6
+0-4,Hospitalizations,Unintentionally struck by or against an object,510.0,2.6
+0-4,Hospitalizations,"Other unintentional injury, mechanism unspecified",785.0,3.9
+0-4,Hospitalizations,Intentional self-harm,,
+0-4,Hospitalizations,Assault,960.0,4.8
+0-4,Hospitalizations,Other or no mechanism specified,1140.0,5.7
+5-14,Hospitalizations,Motor Vehicle Crashes,2395.0,5.8
+5-14,Hospitalizations,Unintentional Falls,2270.0,5.5
+5-14,Hospitalizations,Unintentionally struck by or against an object,980.0,2.4
+5-14,Hospitalizations,"Other unintentional injury, mechanism unspecified",1435.0,3.5
+5-14,Hospitalizations,Intentional self-harm,,
+5-14,Hospitalizations,Assault,195.0,0.5
+5-14,Hospitalizations,Other or no mechanism specified,955.0,2.3
+15-24,Hospitalizations,Motor Vehicle Crashes,12925.0,29.4
+15-24,Hospitalizations,Unintentional Falls,3910.0,8.9
+15-24,Hospitalizations,Unintentionally struck by or against an object,1070.0,2.4
+15-24,Hospitalizations,"Other unintentional injury, mechanism unspecified",3060.0,7.0
+15-24,Hospitalizations,Intentional self-harm,280.0,0.6
+15-24,Hospitalizations,Assault,3125.0,7.1
+15-24,Hospitalizations,Other or no mechanism specified,2050.0,4.7
+25-34,Hospitalizations,Motor Vehicle Crashes,11050.0,25.4
+25-34,Hospitalizations,Unintentional Falls,4470.0,10.3
+25-34,Hospitalizations,Unintentionally struck by or against an object,635.0,1.5
+25-34,Hospitalizations,"Other unintentional injury, mechanism unspecified",2600.0,6.0
+25-34,Hospitalizations,Intentional self-harm,440.0,1.0
+25-34,Hospitalizations,Assault,4320.0,9.9
+25-34,Hospitalizations,Other or no mechanism specified,1965.0,4.5
+35-44,Hospitalizations,Motor Vehicle Crashes,7305.0,18.1
+35-44,Hospitalizations,Unintentional Falls,5640.0,13.9
+35-44,Hospitalizations,Unintentionally struck by or against an object,610.0,1.5
+35-44,Hospitalizations,"Other unintentional injury, mechanism unspecified",2255.0,5.6
+35-44,Hospitalizations,Intentional self-harm,340.0,0.8
+35-44,Hospitalizations,Assault,2865.0,7.1
+35-44,Hospitalizations,Other or no mechanism specified,1920.0,4.7
+45-54,Hospitalizations,Motor Vehicle Crashes,8490.0,19.6
+45-54,Hospitalizations,Unintentional Falls,12010.0,27.7
+45-54,Hospitalizations,Unintentionally struck by or against an object,685.0,1.6
+45-54,Hospitalizations,"Other unintentional injury, mechanism unspecified",3140.0,7.2
+45-54,Hospitalizations,Intentional self-harm,350.0,0.8
+45-54,Hospitalizations,Assault,3290.0,7.6
+45-54,Hospitalizations,Other or no mechanism specified,2775.0,6.4
+55-64,Hospitalizations,Motor Vehicle Crashes,7280.0,18.2
+55-64,Hospitalizations,Unintentional Falls,18490.0,46.2
+55-64,Hospitalizations,Unintentionally struck by or against an object,765.0,1.9
+55-64,Hospitalizations,"Other unintentional injury, mechanism unspecified",3165.0,7.9
+55-64,Hospitalizations,Intentional self-harm,145.0,0.4
+55-64,Hospitalizations,Assault,1780.0,4.4
+55-64,Hospitalizations,Other or no mechanism specified,4215.0,10.5
+65-74,Hospitalizations,Motor Vehicle Crashes,4485.0,17.0
+65-74,Hospitalizations,Unintentional Falls,25235.0,95.6
+65-74,Hospitalizations,Unintentionally struck by or against an object,790.0,3.0
+65-74,Hospitalizations,"Other unintentional injury, mechanism unspecified",2180.0,8.3
+65-74,Hospitalizations,Intentional self-harm,85.0,0.3
+65-74,Hospitalizations,Assault,535.0,2.0
+65-74,Hospitalizations,Other or no mechanism specified,5085.0,19.3
+75+,Hospitalizations,Motor Vehicle Crashes,3965.0,20.0
+75+,Hospitalizations,Unintentional Falls,74005.0,373.2
+75+,Hospitalizations,Unintentionally struck by or against an object,1045.0,5.3
+75+,Hospitalizations,"Other unintentional injury, mechanism unspecified",2550.0,12.9
+75+,Hospitalizations,Intentional self-harm,70.0,0.4
+75+,Hospitalizations,Assault,325.0,1.6
+75+,Hospitalizations,Other or no mechanism specified,11360.0,57.3
+Total,Hospitalizations,Motor Vehicle Crashes,58765.0,18.4
+Total,Hospitalizations,Unintentional Falls,150730.0,47.3
+Total,Hospitalizations,Unintentionally struck by or against an object,7090.0,2.2
+Total,Hospitalizations,"Other unintentional injury, mechanism unspecified",21170.0,6.6
+Total,Hospitalizations,Intentional self-harm,1730.0,0.5
+Total,Hospitalizations,Assault,17395.0,5.5
+Total,Hospitalizations,Other or no mechanism specified,31465.0,9.9
+0-17,Deaths,Motor Vehicle Crashes,931.0,1.3
+0-17,Deaths,Unintentional Falls,48.0,0.1
+0-17,Deaths,Unintentionally struck by or against an object,52.0,0.1
+0-17,Deaths,"Other unintentional injury, mechanism unspecified",308.0,0.4
+0-17,Deaths,Intentional self-harm,,
+0-17,Deaths,Assault,611.0,0.8
+0-17,Deaths,Other or no mechanism specified,61.0,0.1
+0-4,Deaths,Motor Vehicle Crashes,187.0,0.9
+0-4,Deaths,Unintentional Falls,19.0,0.1
+0-4,Deaths,Unintentionally struck by or against an object,27.0,0.1
+0-4,Deaths,"Other unintentional injury, mechanism unspecified",136.0,0.7
+0-4,Deaths,Intentional self-harm,,
+0-4,Deaths,Assault,322.0,1.6
+0-4,Deaths,Other or no mechanism specified,30.0,0.2
+5-14,Deaths,Motor Vehicle Crashes,326.0,0.8
+5-14,Deaths,Unintentional Falls,16.0,0.0
+5-14,Deaths,Unintentionally struck by or against an object,19.0,0.0
+5-14,Deaths,"Other unintentional injury, mechanism unspecified",110.0,0.3
+5-14,Deaths,Intentional self-harm,,
+5-14,Deaths,Assault,117.0,0.3
+5-14,Deaths,Other or no mechanism specified,19.0,0.0
+15-24,Deaths,Motor Vehicle Crashes,2419.0,5.5
+15-24,Deaths,Unintentional Falls,95.0,0.2
+15-24,Deaths,Unintentionally struck by or against an object,21.0,0.0
+15-24,Deaths,"Other unintentional injury, mechanism unspecified",344.0,0.8
+15-24,Deaths,Intentional self-harm,2171.0,4.9
+15-24,Deaths,Assault,1165.0,2.7
+15-24,Deaths,Other or no mechanism specified,96.0,0.2
+25-34,Deaths,Motor Vehicle Crashes,1960.0,4.5
+25-34,Deaths,Unintentional Falls,175.0,0.4
+25-34,Deaths,Unintentionally struck by or against an object,34.0,0.1
+25-34,Deaths,"Other unintentional injury, mechanism unspecified",345.0,0.8
+25-34,Deaths,Intentional self-harm,2622.0,6.0
+25-34,Deaths,Assault,1110.0,2.6
+25-34,Deaths,Other or no mechanism specified,125.0,0.3
+35-44,Deaths,Motor Vehicle Crashes,1402.0,3.5
+35-44,Deaths,Unintentional Falls,328.0,0.8
+35-44,Deaths,Unintentionally struck by or against an object,41.0,0.1
+35-44,Deaths,"Other unintentional injury, mechanism unspecified",388.0,1.0
+35-44,Deaths,Intentional self-harm,2502.0,6.2
+35-44,Deaths,Assault,732.0,1.8
+35-44,Deaths,Other or no mechanism specified,152.0,0.4
+45-54,Deaths,Motor Vehicle Crashes,1484.0,3.4
+45-54,Deaths,Unintentional Falls,908.0,2.1
+45-54,Deaths,Unintentionally struck by or against an object,62.0,0.1
+45-54,Deaths,"Other unintentional injury, mechanism unspecified",618.0,1.4
+45-54,Deaths,Intentional self-harm,3334.0,7.7
+45-54,Deaths,Assault,633.0,1.5
+45-54,Deaths,Other or no mechanism specified,297.0,0.7
+55-64,Deaths,Motor Vehicle Crashes,1287.0,3.2
+55-64,Deaths,Unintentional Falls,1674.0,4.2
+55-64,Deaths,Unintentionally struck by or against an object,70.0,0.2
+55-64,Deaths,"Other unintentional injury, mechanism unspecified",585.0,1.5
+55-64,Deaths,Intentional self-harm,3233.0,8.1
+55-64,Deaths,Assault,410.0,1.0
+55-64,Deaths,Other or no mechanism specified,393.0,1.0
+65-74,Deaths,Motor Vehicle Crashes,797.0,3.0
+65-74,Deaths,Unintentional Falls,2324.0,8.8
+65-74,Deaths,Unintentionally struck by or against an object,60.0,0.2
+65-74,Deaths,"Other unintentional injury, mechanism unspecified",504.0,1.9
+65-74,Deaths,Intentional self-harm,2244.0,8.5
+65-74,Deaths,Assault,241.0,0.9
+65-74,Deaths,Other or no mechanism specified,356.0,1.3
+75+,Deaths,Motor Vehicle Crashes,794.0,4.0
+75+,Deaths,Unintentional Falls,10400.0,52.4
+75+,Deaths,Unintentionally struck by or against an object,44.0,0.2
+75+,Deaths,"Other unintentional injury, mechanism unspecified",859.0,4.3
+75+,Deaths,Intentional self-harm,2212.0,11.2
+75+,Deaths,Assault,174.0,0.9
+75+,Deaths,Other or no mechanism specified,1079.0,5.4
+Total,Deaths,Motor Vehicle Crashes,10656.0,3.3
+Total,Deaths,Unintentional Falls,15939.0,5.0
+Total,Deaths,Unintentionally struck by or against an object,378.0,0.1
+Total,Deaths,"Other unintentional injury, mechanism unspecified",3889.0,1.2
+Total,Deaths,Intentional self-harm,18485.0,5.8
+Total,Deaths,Assault,4906.0,1.5
+Total,Deaths,Other or no mechanism specified,2547.0,0.8
